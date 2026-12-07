@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://xygvihnloxs0"]
+
+[ext_resource type="Texture2D" uid="uid://f0hjnq845ihl" path="res://Images/piano.png" id="1_ii2bv"]
+
+[node name="Node2D" type="Node2D" unique_id=1668962834]
+
+[node name="Piano" type="Sprite2D" parent="." unique_id=1736539413]
+position = Vector2(27, -42)
+texture = ExtResource("1_ii2bv")
